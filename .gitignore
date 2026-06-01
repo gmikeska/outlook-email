@@ -1,0 +1,17 @@
+node_modules/
+package-lock.json
+
+# Local secrets / token cache (never commit)
+.secrets
+.secrets.*
+secrets.json
+secrets.json.enc
+token-cache
+token-cache.*
+*.local
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp

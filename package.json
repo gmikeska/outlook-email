@@ -1,0 +1,21 @@
+{
+  "name": "openclaw-skill-outlook-email",
+  "version": "0.1.0",
+  "description": "OpenClaw skill: send, read, search, and manage emails in a Microsoft 365 / Outlook.com mailbox via Microsoft Graph.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "outlook-email": "bin/outlook-email.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "start": "node bin/outlook-email.mjs"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.16.2"
+  }
+}
